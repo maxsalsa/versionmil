@@ -1,0 +1,23 @@
+# IPSUM Sistema de Gestión Financiera — https://versionmil.vercel.app
+
+User-agent: *
+Allow: /
+Allow: /llms.txt
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+# Llms-Txt: https://versionmil.vercel.app/llms.txt
+Host: https://versionmil.vercel.app
