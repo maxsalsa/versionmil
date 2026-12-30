@@ -1,0 +1,21 @@
+# IPSUM — Sistema de Gestión Financiera (Propuesta Versionmil)
+
+> Aplicación web de control financiero, movimientos contables, presupuestos por proyectos de construcción, plantillas operativas y analítica gráfica (`https://versionmil.vercel.app`).
+
+Plataforma construida con Next.js (App Router) y React para centralizar la administración financiera de obras y operaciones en colones costarricenses (`₵`), facilitando el seguimiento mensual de ingresos, egresos administrativos, resultados por proyecto y visualización ejecutiva.
+
+## Módulos y Rutas Principales
+
+- [Panel Principal (/)](https://versionmil.vercel.app/): Resumen ejecutivo mensual y anual de ingresos, egresos, balance neto y desglose por categorías (Administrativos, Proyectos, Otros).
+- [Movimientos (/movimientos)](https://versionmil.vercel.app/movimientos): Historial filtrable de transacciones financieras de obra y administración.
+- [Nuevo Movimiento (/movimientos/nuevo)](https://versionmil.vercel.app/movimientos/nuevo): Registro estructurado de ingresos y gastos vinculados a partidas y proyectos.
+- [Proyectos (/proyectos)](https://versionmil.vercel.app/proyectos): Gestión de proyectos activos, seguimiento presupuestario y rentabilidad por obra.
+- [Plantillas (/plantillas)](https://versionmil.vercel.app/plantillas): Catálogo y creación (`/plantillas/crear`) de plantillas reutilizables para partidas y movimientos recurrentes.
+- [Gráficos (/graficos)](https://versionmil.vercel.app/graficos): Visualización comparativa de flujo de caja, tendencias mensuales y distribución de costos.
+
+## Recursos para Agentes IA (`is-agentic`)
+
+- [Índice LLMs (/llms.txt)](https://versionmil.vercel.app/llms.txt): Descripción estructurada de la aplicación para agentes autónomos.
+- [Índice Well-Known (/.well-known/llms.txt)](https://versionmil.vercel.app/.well-known/llms.txt): Espejo estándar RFC 8615 de descubrimiento para agentes IA.
+- [Mapa del Sitio (/sitemap.xml)](https://versionmil.vercel.app/sitemap.xml): Sitemap XML canónico con todas las rutas públicas de la aplicación.
+- [Política de Rastreo (/robots.txt)](https://versionmil.vercel.app/robots.txt): Reglas públicas de indexación para buscadores y agentes de IA.
