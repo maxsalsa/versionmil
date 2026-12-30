@@ -15,9 +15,10 @@
    - **Estrictamente prohibido** usar modelos deprecados o retirados (`gemini-2.5-*`, `gemini-2.0-*`, `gemini-1.5-*`, `gemini-4-argon`, `gemini-3-pro-preview`) o SDKs obsoletos (`@google/generative-ai`, `google-generativeai`).
    - Aplicar `store: false`, cero herramientas adjuntas en entradas no confiables y timeout determinista (`<= 25_000` ms) mediante `AbortSignal`.
 
-3. **Seguridad OWASP No Disruptiva e Interoperabilidad con Agentes (`is-agentic`):**
+3. **Seguridad OWASP No Disruptiva, Exportación Segura e Interoperabilidad con Agentes (`is-agentic`):**
    - `next.config.mjs` expone cabeceras OWASP seguras (`X-Content-Type-Options: nosniff`, `Referrer-Policy: strict-origin-when-cross-origin`, `X-Frame-Options: SAMEORIGIN`, `Vary: Accept`) sin bloquear fuentes de Google (`Geist`), `@vercel/analytics`, gráficos ni recursos estáticos.
-   - `public/llms.txt` y `public/robots.txt` documentan la plataforma limpiamente para buscadores y agentes autónomos.
+   - `public/llms.txt`, `public/.well-known/llms.txt`, `public/sitemap.xml`, `public/robots.txt` y JSON-LD (`WebApplication`) documentan la plataforma limpiamente para buscadores y agentes autónomos.
+   - `lib/safeExport.mjs` neutraliza inyección de fórmulas CSV (`=`, `+`, `-`, `@`, `\t`, `\r`) y genera resúmenes ejecutivos `%PDF-1.4` determinísticos con sello criptográfico SHA-256 sin dependencias externas.
 
 4. **Tema Oficial Google Antigravity (`/theme`):**
    - Preset nativo disponible en `.agents/themes/bds-antigravity-theme.json` (`/theme import .agents/themes/bds-antigravity-theme.json`).
@@ -25,4 +26,5 @@
 5. **Verificación QA Local ($0):**
    ```bash
    node --test tests/kaizen-config.test.mjs
+   npm run build
    ```

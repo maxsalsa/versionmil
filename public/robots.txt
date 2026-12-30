@@ -3,6 +3,8 @@
 User-agent: *
 Allow: /
 Allow: /llms.txt
+Allow: /.well-known/llms.txt
+Allow: /sitemap.xml
 
 User-agent: Googlebot
 Allow: /
@@ -19,5 +21,6 @@ Allow: /
 User-agent: PerplexityBot
 Allow: /
 
+Sitemap: https://versionmil.vercel.app/sitemap.xml
 # Llms-Txt: https://versionmil.vercel.app/llms.txt
 Host: https://versionmil.vercel.app

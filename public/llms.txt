@@ -16,4 +16,6 @@ Plataforma construida con Next.js (App Router) y React para centralizar la admin
 ## Recursos para Agentes IA (`is-agentic`)
 
 - [Índice LLMs (/llms.txt)](https://versionmil.vercel.app/llms.txt): Descripción estructurada de la aplicación para agentes autónomos.
+- [Índice Well-Known (/.well-known/llms.txt)](https://versionmil.vercel.app/.well-known/llms.txt): Espejo estándar RFC 8615 de descubrimiento para agentes IA.
+- [Mapa del Sitio (/sitemap.xml)](https://versionmil.vercel.app/sitemap.xml): Sitemap XML canónico con todas las rutas públicas de la aplicación.
 - [Política de Rastreo (/robots.txt)](https://versionmil.vercel.app/robots.txt): Reglas públicas de indexación para buscadores y agentes de IA.
