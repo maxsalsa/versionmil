@@ -5,6 +5,7 @@ import { useState, useEffect, Suspense } from "react"
 import { ChevronLeft, Utensils, Package, Hammer, Wrench, Check } from "lucide-react"
 import Link from "next/link"
 import { useRouter, useSearchParams } from "next/navigation"
+import { TurnstileWidget } from "@/components/turnstile-widget"
 
 const categorias = [
   { id: "comida", nombre: "Comida", icon: Utensils, color: "bg-orange-500" },
@@ -28,6 +29,7 @@ function NuevoMovimientoForm() {
   const [plantilla, setPlantilla] = useState("")
   const [showSuccess, setShowSuccess] = useState(false)
   const [theme, setTheme] = useState<"dark" | "light">("dark")
+  const [turnstileReset, setTurnstileReset] = useState(0)
 
   useEffect(() => {
     const savedTheme = localStorage.getItem("ipsum-theme") as "light" | "dark" | null
@@ -45,6 +47,7 @@ function NuevoMovimientoForm() {
 
   const handleGuardar = (e: React.FormEvent) => {
     e.preventDefault()
+    setTurnstileReset((n) => n + 1)
     setShowSuccess(true)
     setTimeout(() => {
       router.push("/movimientos")
@@ -213,6 +216,14 @@ function NuevoMovimientoForm() {
                 value={monto}
                 onChange={(e) => setMonto(e.target.value)}
                 required
+              />
+            </div>
+
+            <div className="pt-2">
+              <TurnstileWidget
+                action="financial_entry"
+                theme={theme}
+                resetSignal={turnstileReset}
               />
             </div>
           </div>
